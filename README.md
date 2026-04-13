@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Paulo Esquerdo 👋
 
-<!--
-**EngPauloEsquerdo/EngPauloEsquerdo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GIS Analyst in training, focused on geoprocessing, remote sensing, and environmental analysis in the Amazon region.
 
-Here are some ideas to get you started:
+## 🌎 Areas of Interest
+- Geoprocessing and GIS
+- Remote Sensing
+- Environmental Monitoring
+- Watershed Analysis
+- Land Use and Land Cover
+- Environmental Registry (CAR)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- QGIS
+- Google Earth Engine
+- R
+- Python
+- MapBiomas
+
+## 📌 Featured Projects
+- [Morphometric Analysis of a Watershed](https://github.com/EngPauloEsquerdo/morphometric-analysis-watershed)
+- [Land Use and Coastal Dynamics in Combu Island](https://github.com/EngPauloEsquerdo/land-use-coastal-dynamics-combu)
+
+## 📫 Contact
+- LinkedIn: www.linkedin.com/in/paulo-ricardo-de-carvalho-esquerdo-69b6a7379
+- Email: paulo.esquerdo@outlook.com
+
+## 📈 Current Focus
+Currently developing projects related to watershed morphometry, environmental vulnerability, land use dynamics, and geospatial analysis applied to the Amazon region.
