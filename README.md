@@ -1,29 +1,18 @@
-# Hi, I'm Paulo Esquerdo 👋
+# Paulo Esquerdo
 
-GIS Analyst in training, focused on geoprocessing, remote sensing, and environmental analysis in the Amazon region.
+Sou analista de SIG em formação, com foco em geoprocessamento, sensoriamento remoto e análise ambiental na Amazônia. Este portfólio reúne estudos de bacias hidrográficas, cartografia temática e monitoramento do uso e da cobertura da terra.
 
-## 🌎 Areas of Interest
-- Geoprocessing and GIS
-- Remote Sensing
-- Environmental Monitoring
-- Watershed Analysis
-- Land Use and Land Cover
-- Environmental Registry (CAR)
+I am a GIS analyst in training, focused on geospatial analysis, remote sensing, and environmental analysis in the Brazilian Amazon. This portfolio brings together watershed studies, thematic mapping, and land-cover monitoring.
 
-## 🛠️ Tools & Technologies
-- QGIS
-- Google Earth Engine
-- R
-- Python
-- MapBiomas
+## Projetos / Projects
 
-## 📌 Featured Projects
-- [Morphometric Analysis of a Watershed](https://github.com/EngPauloEsquerdo/morphometric-analysis-watershed)
-- [Land Use and Coastal Dynamics in Combu Island](https://github.com/EngPauloEsquerdo/land-use-coastal-dynamics-combu)
+| Projeto / Project | O que você encontra / What to explore |
+| --- | --- |
+| [Morfometria da bacia do rio Curuá-Una](https://github.com/EngPauloEsquerdo/morphometric-analysis-watershed) | Delimitação da bacia, rede de drenagem, seis mapas temáticos e tabela morfométrica.<br>Watershed delineation, drainage network, six maps, and a morphometric summary. |
+| [Uso da terra e dinâmica de borda na Ilha do Combu](https://github.com/EngPauloEsquerdo/land-use-coastal-dynamics-combu) | Mapas da ilha e dos igarapés, séries de NDVI, NDWI e BSI de 2016 a 2023 e scripts de visualização.<br>Island and creek maps, 2016–2023 NDVI, NDWI, and BSI time series, and plotting scripts. |
 
-## 📫 Contact
-- LinkedIn: www.linkedin.com/in/paulo-ricardo-de-carvalho-esquerdo-69b6a7379
-- Email: paulo.esquerdo@outlook.com
+**Ferramentas / Tools** · QGIS, Google Earth Engine, MapBiomas, Python e R.
 
-## 📈 Current Focus
-Currently developing projects related to watershed morphometry, environmental vulnerability, land use dynamics, and geospatial analysis applied to the Amazon region.
+## Contato / Contact
+
+[LinkedIn](https://www.linkedin.com/in/paulo-ricardo-de-carvalho-esquerdo-69b6a7379/) · [E-mail](mailto:paulo.esquerdo@outlook.com)
